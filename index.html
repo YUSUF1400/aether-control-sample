@@ -86,14 +86,14 @@ h2{font-size:17px;line-height:1.55;font-weight:700;margin:22px 0 10px;letter-spa
 .hero .title{font-size:16px;font-weight:700}
 .hero .desc{font-size:12.5px;color:var(--txt2);line-height:1.9;margin-top:4px}
 .agent{
-  display:block;width:82px;height:auto;object-fit:contain;flex:none;
-  filter:drop-shadow(0 0 14px rgba(110,139,255,.38)) drop-shadow(0 0 30px rgba(139,108,255,.22));
+  display:block;width:96px;height:auto;object-fit:contain;flex:none;
+  filter:drop-shadow(0 0 14px rgba(110,139,255,.42)) drop-shadow(0 0 30px rgba(139,108,255,.26));
   animation:float 5.2s ease-in-out infinite, glow 4.2s ease-in-out infinite;
   transform-origin:50% 78%;
 }
-.agent.sm{width:64px}
-@keyframes float{0%,100%{transform:translateY(0) rotate(-1.2deg) scale(1)}50%{transform:translateY(-7px) rotate(1.2deg) scale(1.025)}}
-@keyframes glow{0%,100%{filter:drop-shadow(0 0 12px rgba(110,139,255,.30)) drop-shadow(0 0 26px rgba(139,108,255,.18))}50%{filter:drop-shadow(0 0 18px rgba(110,139,255,.55)) drop-shadow(0 0 40px rgba(139,108,255,.30))}}
+.agent.sm{width:74px}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-1.4deg) scale(1)}50%{transform:translateY(-8px) rotate(1.4deg) scale(1.03)}}
+@keyframes glow{0%,100%{filter:drop-shadow(0 0 12px rgba(110,139,255,.34)) drop-shadow(0 0 26px rgba(139,108,255,.20))}50%{filter:drop-shadow(0 0 20px rgba(110,139,255,.62)) drop-shadow(0 0 44px rgba(139,108,255,.34))}}
 .voice.listening .agent{animation:float 1.6s ease-in-out infinite, glow .9s ease-in-out infinite}
 
 .btn{
@@ -246,7 +246,7 @@ h2{font-size:17px;line-height:1.55;font-weight:700;margin:22px 0 10px;letter-spa
             <div class="desc">برای فرمان دادن، هر جا که هستی روی شبح بزن.</div>
             <div style="margin-top:12px"><span class="chip"><span class="dot" style="color:var(--blue)"></span>فعال روی صفحه</span></div>
           </div>
-          <img class="agent" src="assets/ghost.svg" width="82" height="106" alt="عامل متحرک آتر">
+          <img class="agent" src="assets/ghost.webp" width="96" height="124" alt="عامل متحرک آتر">
         </div>
       </div>
 
@@ -318,7 +318,7 @@ h2{font-size:17px;line-height:1.55;font-weight:700;margin:22px 0 10px;letter-spa
 
       <div class="card voice" id="voiceCard">
         <div class="eyes-wrap">
-          <img class="agent sm" src="assets/ghost.svg" width="64" height="83" alt="" aria-hidden="true">
+          <img class="agent sm" src="assets/ghost.webp" width="74" height="95" alt="" aria-hidden="true">
           <div class="voice-info">
             <div class="st" id="voiceState">آماده شنیدن</div>
             <div class="hint" id="voiceHint">دکمه میکروفون را بزن تا حرف بزنی.</div>
