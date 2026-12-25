@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260" width="200" height="260" role="img" aria-label="عامل متحرک آتر">
+  <defs>
+    <linearGradient id="cloak" x1="0.2" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#f2f2f7"/>
+      <stop offset="0.35" stop-color="#c9c9d4"/>
+      <stop offset="0.62" stop-color="#8e8e9c"/>
+      <stop offset="0.82" stop-color="#b9b9c6"/>
+      <stop offset="1" stop-color="#5a5a68"/>
+    </linearGradient>
+    <linearGradient id="cloakShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2b2b38" stop-opacity="0.55"/>
+      <stop offset="0.25" stop-color="#2b2b38" stop-opacity="0"/>
+      <stop offset="0.78" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2b2b38" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="hoodRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.08"/>
+    </linearGradient>
+    <radialGradient id="face" cx="0.5" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#e9e9f1"/>
+      <stop offset="0.55" stop-color="#a3a3b2"/>
+      <stop offset="1" stop-color="#4a4a58"/>
+    </radialGradient>
+    <radialGradient id="eyeCyan" cx="0.5" cy="0.45" r="0.6">
+      <stop offset="0" stop-color="#eaffff"/>
+      <stop offset="0.35" stop-color="#6fe6ff"/>
+      <stop offset="1" stop-color="#0d6f92"/>
+    </radialGradient>
+    <radialGradient id="eyeViolet" cx="0.5" cy="0.45" r="0.6">
+      <stop offset="0" stop-color="#f6e9ff"/>
+      <stop offset="0.35" stop-color="#c79bff"/>
+      <stop offset="1" stop-color="#5a2c9c"/>
+    </radialGradient>
+    <radialGradient id="smoke" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#cfd2e6" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#8a8fb0" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#8a8fb0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aura" cx="0.5" cy="0.55" r="0.5">
+      <stop offset="0" stop-color="#7c93f5" stop-opacity="0.35"/>
+      <stop offset="0.55" stop-color="#a088f0" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#a088f0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="glow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="wisp" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.6"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="100" cy="140" rx="92" ry="108" fill="url(#aura)"/>
+
+  <g filter="url(#wisp)" opacity="0.9">
+    <path d="M54 196 C36 190 22 198 14 214 C30 210 38 216 40 226 C50 216 60 214 68 218 Z" fill="url(#smoke)"/>
+    <path d="M146 196 C164 190 178 198 186 214 C170 210 162 216 160 226 C150 216 140 214 132 218 Z" fill="url(#smoke)"/>
+    <ellipse cx="62" cy="232" rx="34" ry="15" fill="url(#smoke)"/>
+    <ellipse cx="140" cy="236" rx="36" ry="16" fill="url(#smoke)"/>
+    <ellipse cx="100" cy="246" rx="40" ry="14" fill="url(#smoke)"/>
+  </g>
+
+  <path d="M100 24 C64 26 46 60 47 102 C48 126 42 148 30 178 C24 194 16 208 12 218 C30 222 44 216 56 220 C62 224 68 228 76 226 L124 226 C132 228 138 224 144 220 C156 216 170 222 188 218 C184 208 176 194 170 178 C158 148 152 126 153 102 C154 60 136 26 100 24 Z"
+        fill="url(#cloak)"/>
+  <path d="M100 24 C64 26 46 60 47 102 C48 126 42 148 30 178 C24 194 16 208 12 218 C30 222 44 216 56 220 C62 224 68 228 76 226 L124 226 C132 228 138 224 144 220 C156 216 170 222 188 218 C184 208 176 194 170 178 C158 148 152 126 153 102 C154 60 136 26 100 24 Z"
+        fill="url(#cloakShade)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-linecap="round">
+    <path d="M84 140 C80 168 74 196 66 218" stroke-width="2.2"/>
+    <path d="M116 140 C120 168 126 196 134 218" stroke-width="2.2"/>
+    <path d="M100 150 C100 176 100 200 100 224" stroke-width="1.6"/>
+  </g>
+  <g fill="none" stroke="#1b1b26" stroke-opacity="0.30" stroke-linecap="round">
+    <path d="M92 150 C90 176 86 200 80 222" stroke-width="2.4"/>
+    <path d="M108 150 C110 176 114 200 120 222" stroke-width="2.4"/>
+  </g>
+  <path d="M56 132 C46 146 42 160 44 172 C52 170 58 160 62 148 Z" fill="url(#cloak)"/>
+  <path d="M144 132 C154 146 158 160 156 172 C148 170 142 160 138 148 Z" fill="url(#cloak)"/>
+  <path d="M42 172 C46 178 52 178 56 174" fill="none" stroke="#2b2b38" stroke-opacity="0.5" stroke-width="2"/>
+  <path d="M158 172 C154 178 148 178 144 174" fill="none" stroke="#2b2b38" stroke-opacity="0.5" stroke-width="2"/>
+
+  <path d="M100 22 C66 24 48 54 50 92 C52 118 66 134 84 140 L116 140 C134 134 148 118 150 92 C152 54 134 24 100 22 Z" fill="url(#cloak)"/>
+  <path d="M100 22 C66 24 48 54 50 92 C52 118 66 134 84 140" fill="none" stroke="url(#hoodRim)" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M100 46 C78 46 68 64 70 86 C72 104 84 116 100 116 C116 116 128 104 130 86 C132 64 122 46 100 46 Z" fill="#0b0b12"/>
+  <path d="M100 50 C82 50 73 66 75 85 C77 100 87 111 100 111 C113 111 123 100 125 85 C127 66 118 50 100 50 Z" fill="url(#face)" opacity="0.92"/>
+  <g filter="url(#glow)">
+    <ellipse cx="86" cy="84" rx="10.5" ry="13" fill="url(#eyeCyan)"/>
+    <ellipse cx="114" cy="84" rx="10.5" ry="13" fill="url(#eyeViolet)"/>
+  </g>
+  <ellipse cx="83" cy="78" rx="3.6" ry="4.4" fill="#ffffff" opacity="0.9"/>
+  <ellipse cx="111" cy="78" rx="3.6" ry="4.4" fill="#ffffff" opacity="0.9"/>
+  <path d="M76 102 C86 110 114 110 124 102" fill="none" stroke="#2b2b38" stroke-opacity="0.35" stroke-width="1.6" stroke-linecap="round"/>
+
+  <ellipse cx="92" cy="228" rx="6" ry="3.4" fill="#c9c9d4"/>
+  <ellipse cx="108" cy="228" rx="6" ry="3.4" fill="#c9c9d4"/>
+</svg>
